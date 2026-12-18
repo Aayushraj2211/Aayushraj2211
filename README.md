@@ -1,9 +1,5 @@
 <div align="center">
 
-  <img src="./assets/hud-header.svg" alt="Cyber Tracking HUD" width="100%" />
-
-  <br />
-
   <img src="./assets/butterfly.gif" alt="Cyber Glitch Butterfly" width="260" />
 
   # Hey there, I'm Aayush Raj 👋
