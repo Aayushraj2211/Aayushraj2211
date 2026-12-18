@@ -74,8 +74,10 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayushraj2211&layout=compact&theme=tokyonight&hide_border=true&bg_color=050508&title_color=00f0ff&text_color=e6edf3" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="Section Divider" width="100%" />
+</p>
+
 <div align="center">
-  <img src="./assets/hud-footer.svg" alt="Telemetry Footer" width="100%" />
-  <br /><br />
   <sub>⭐️ Designed with precision by <a href="https://github.com/Aayushraj2211">Aayush Raj</a></sub>
 </div>
