@@ -1,9 +1,15 @@
 <div align="center">
 
+  <img src="./assets/hud-header.svg" alt="Cyber Tracking HUD" width="100%" />
+
+  <br />
+
+  <img src="./assets/butterfly.gif" alt="Cyber Glitch Butterfly" width="260" />
+
   # Hey there, I'm Aayush Raj 👋
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=570&lines=Game+Developer+%F0%9F%8E%AE;Video+Editor+%26+Creator+%F0%9F%8E%AC;Tech+Lead+%40+HPL+(VIT+Bhopal)+%F0%9F%9A%80;B.Tech+Student+at+VIT+Bhopal+%F0%9F%8E%93;Crafting+Interactive+Experiences+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=570&lines=Game+Developer+%F0%9F%8E%AE;Video+Editor+%26+Creator+%F0%9F%8E%AC;Tech+Lead+%40+HPL+(VIT+Bhopal)+%F0%9F%9A%80;B.Tech+Student+at+VIT+Bhopal+%F0%9F%8E%93;Crafting+Interactive+Experiences+%E2%9C%A8" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -30,7 +36,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="Section Divider" width="100%" />
+</p>
 
 ### 📌 About Me
 
@@ -42,7 +50,9 @@
 - 🌐 **Web Development:** Familiar with **HTML5** & **CSS3**
 - 💬 **Ask me about:** Game engines, video editing workflows, and tech initiatives
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="Section Divider" width="100%" />
+</p>
 
 ### 🛠️ Skills & Technologies
 
@@ -53,21 +63,23 @@
 | **Web & Design** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 | **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="Section Divider" width="100%" />
+</p>
 
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aayushraj2211&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Aayush's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aayushraj2211&theme=tokyonight&hide_border=true&background=0d1117" alt="Aayush's Streak Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Aayushraj2211&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050508&title_color=00f0ff&icon_color=ff2bd6&text_color=e6edf3" alt="Aayush's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aayushraj2211&theme=tokyonight&hide_border=true&background=050508&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff&sideLabels=00f0ff&currStreakNum=ffffff&sideNums=e6edf3&dates=9ca3af" alt="Aayush's Streak Stats" width="48%" />
 </div>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayushraj2211&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayushraj2211&layout=compact&theme=tokyonight&hide_border=true&bg_color=050508&title_color=00f0ff&text_color=e6edf3" alt="Top Languages" />
 </p>
 
----
-
 <div align="center">
+  <img src="./assets/hud-footer.svg" alt="Telemetry Footer" width="100%" />
+  <br /><br />
   <sub>⭐️ Designed with precision by <a href="https://github.com/Aayushraj2211">Aayush Raj</a></sub>
 </div>
